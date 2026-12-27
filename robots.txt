@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://ninipetals.netlify.app/sitemap.xml
